@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description xmlns="http://openoffice.org/extensions/description/2006"
+             xmlns:d="http://openoffice.org/extensions/description/2006"
+             xmlns:xlink="http://www.w3.org/1999/xlink">
+             
+    <identifier value="org.libreoffice.extensions.AccessibilityChecker" />
+    <version value="1.0.0" />
+    
+    <display-name>
+        <name xml:lang="en">Document Accessibility Checker</name>
+    </display-name>
+    
+    <publisher>
+        <name xlink:href="https://github.com/Gloubs-Studio/LibreOffice-Extension-AccessibilityChecker" lang='en'>Gloubs Studio</name>
+    </publisher>
+
+    <icon>
+        <default xlink:href="icon.png"/> <!-- 42x42px -->
+    </icon>
+
+    <extension-description>
+        <src lang="en" xlink:href="description_en.txt" />
+    </extension-description>
+    
+</description>
